@@ -78,7 +78,7 @@
 <body>
   <main>
     <div class="brand"><h1>Godwit</h1><span class="dot">●</span></div>
-    <p class="updated">Privacy Policy · Last updated: June 9, 2026</p>
+    <p class="updated">Privacy Policy · Last updated: December 1, 2026</p>
 
     <p class="lede">Godwit is a hands-free birding companion. We designed it to keep your data on your device. <strong>Godwit does not have user accounts, does not run analytics or advertising, and does not collect or transmit your personal data to us or to any third-party tracker.</strong></p>
 
@@ -86,15 +86,25 @@
     <ul>
       <li>All bird identification (audio) and voice logging (speech) happen <strong>on your device</strong>. Audio and speech are <strong>never uploaded</strong>.</li>
       <li>Your sightings, sessions, and walk track are stored <strong>locally on your device</strong>.</li>
-      <li>Location is used <strong>on your device</strong> to tag sightings and map your walk; it is <strong>not</strong> sent to us.</li>
-      <li>The only network requests Godwit makes are to fetch public reference <strong>photos</strong> of birds, and any export/sharing <strong>you</strong> initiate.</li>
+      <li>Location is used <strong>on your device</strong> to tag sightings and map your walk; it is <strong>not</strong> sent to us. Showing a route map and preparing an eBird export use <strong>Apple Maps</strong> services (see below).</li>
+      <li>The only network requests Godwit makes are to fetch public reference <strong>photos</strong> of birds, to <strong>Apple Maps</strong> for map tiles and place names, and any export/sharing <strong>you</strong> initiate.</li>
     </ul>
 
     <h2>What Godwit accesses, and why</h2>
     <p><strong>Microphone.</strong> While a listening session is running, Godwit processes audio <strong>on-device</strong> to identify bird calls. Short clips of detected calls may be kept <strong>locally</strong> so you can replay them (“Hear”). Audio is not sent off the device.</p>
     <p><strong>Speech recognition (optional — “Voice logging”).</strong> If you enable voice logging, Godwit uses Apple’s <strong>on-device</strong> speech recognition to turn a spoken bird name into a logged sighting. Speech is recognized on the device and is <strong>not</strong> sent to Apple’s servers or to us.</p>
-    <p><strong>Location (optional).</strong> With your permission, Godwit uses your location to tag sightings and draw your session route, and to suggest a nearby place name for an eBird-format export. Location data is stored <strong>locally</strong> and is <strong>not</strong> transmitted to us.</p>
-    <p><strong>Bluetooth (optional).</strong> If you use compatible glasses, Godwit connects over Bluetooth to show bird IDs on the display. No personal data is collected through this connection.</p>
+    <p><strong>Location (optional).</strong> With your permission, Godwit uses your location to tag sightings and draw your session route, and to suggest a nearby place name for an eBird-format export. Location data is stored <strong>locally</strong> and is <strong>not</strong> transmitted to us. Place-name lookups and the route map use Apple Maps — see “Maps and place names” below.</p>
+    <p><strong>Bluetooth and local network (optional).</strong> If you use compatible Meta glasses, Godwit connects to them over Bluetooth or your local Wi-Fi network to show bird IDs on the display. Godwit uses Meta’s Wearables Device Access Toolkit, and setting up the glasses goes through Meta’s <strong>Meta AI</strong> app, which is governed by <a href="https://www.meta.com/legal/privacy-policy/">Meta’s privacy policy</a>. Godwit <strong>opts out</strong> of the toolkit’s analytics and crash reporting, so the toolkit does not send Godwit usage or crash data to Meta.</p>
+    <p><strong>Glasses microphone and head motion (optional, beta).</strong> If you choose to listen with the glasses, Godwit receives audio from the glasses’ microphones (and, for the heard-direction arrow, the glasses’ motion sensors) over that same connection and processes it <strong>on your phone</strong>, exactly like phone audio — it is not sent to us. Meta’s toolkit only delivers glasses audio alongside a camera stream, so the glasses’ camera runs (and its light is on) while they listen; Godwit asks for the smallest stream and never keeps, decodes or sends any video. Meta AI asks for camera and microphone access for Godwit the first time.</p>
+
+    <h2>Maps and place names (Apple)</h2>
+    <p>Godwit uses Apple’s mapping services, which are governed by <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>:</p>
+    <ul>
+      <li><strong>Route map.</strong> When you view a session’s route, the map loads Apple Maps tiles for the area shown.</li>
+      <li><strong>Export location.</strong> When you open the eBird export screen, Godwit sends a representative coordinate from that session to Apple to suggest a place name, state, and country.</li>
+      <li><strong>Location search.</strong> If you search for a location on the export screen, the text you type is sent to Apple to find matching places.</li>
+    </ul>
+    <p>Godwit sends this information only to Apple, only to answer that request, and never to us or anyone else.</p>
 
     <h2>Bird reference photos (third-party services)</h2>
     <p>To show a photo of an identified species, Godwit uses bundled images where possible. When a species isn’t bundled, Godwit requests a public photo from <strong>Wikimedia Commons</strong> and/or <strong>iNaturalist</strong> by sending the <strong>species name</strong> (not any personal information). As with any web request, those services receive your device’s IP address. Their use of that information is governed by their own privacy policies:</p>
