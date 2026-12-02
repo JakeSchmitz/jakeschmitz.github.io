@@ -1,5 +1,4 @@
 import Navbar from './components/Navbar'
-import Hero from './sections/Hero'
 import Work from './sections/Work'
 import About from './sections/About'
 import Photos from './sections/Photos'
@@ -10,7 +9,7 @@ function App() {
     <div className="min-h-screen bg-canvas font-sans text-ink">
       <Navbar />
       <main>
-        <Hero />
+        <h1 className="sr-only">Jake Schmitz</h1>
         <Work />
         <About />
         <Photos />

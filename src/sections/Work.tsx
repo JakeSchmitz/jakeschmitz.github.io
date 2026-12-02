@@ -3,6 +3,7 @@ interface Project {
   name: string
   tagline: string
   description: string
+  note?: React.ReactNode
   platform: string
   status: string
   icon: string
@@ -18,8 +19,21 @@ const projects: Project[] = [
     description:
       'An iOS companion that identifies the birds around you from their calls — entirely on-device. Voice-log sightings without touching your phone, map your walks, export to eBird, and optionally get live IDs on AI glasses. No accounts, no tracking.',
     platform: 'iOS',
-    status: 'App Store soon',
+    status: 'In preview',
     icon: '/godwit-icon.png',
+    note: (
+      <>
+        In preview until Meta allows developers to publish glasses apps. In the meantime
+        it's on TestFlight —{' '}
+        <a
+          href="mailto:jake.schmitz101@gmail.com?subject=Godwit%20TestFlight"
+          className="font-medium text-ink underline underline-offset-4 hover:opacity-70"
+        >
+          email me
+        </a>{' '}
+        for an invite.
+      </>
+    ),
     link: { label: 'Privacy policy', href: '/godwit/privacy.html' },
   },
   {
@@ -47,7 +61,7 @@ const projects: Project[] = [
   {
     index: '04',
     name: 'Pickle Sense',
-    tagline: 'Pickleball strategy you can feel.',
+    tagline: 'Learn pickleball shot selection by playing.',
     description:
       'A pickleball trainer that teaches shot selection through play: short lessons on a live simulated court, instant feedback on every choice, and a rally mode to test your instincts. Progress stays on your device.',
     platform: 'iOS',
@@ -58,11 +72,10 @@ const projects: Project[] = [
 
 const Work = () => {
   return (
-    <section id="work" className="scroll-mt-16 border-t border-edge">
-      <div className="mx-auto max-w-4xl px-6 py-20">
-        <p className="text-sm font-medium uppercase tracking-[0.2em] text-ink-2">Work</p>
-        <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-          Apps from the past year
+    <section id="work" className="scroll-mt-16">
+      <div className="mx-auto max-w-4xl px-6 pb-20 pt-16 sm:pt-24">
+        <h2 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+          What I've been up to lately
         </h2>
         <div className="mt-12 divide-y divide-edge">
           {projects.map((project) => (
@@ -88,6 +101,9 @@ const Work = () => {
                   </div>
                 </div>
                 <p className="mt-5 max-w-2xl leading-relaxed text-ink-2">{project.description}</p>
+                {project.note && (
+                  <p className="mt-3 max-w-2xl leading-relaxed text-ink-2">{project.note}</p>
+                )}
                 {project.link && (
                   <a
                     href={project.link.href}

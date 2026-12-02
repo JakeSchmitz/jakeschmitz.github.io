@@ -30,8 +30,9 @@ const About = () => {
             className="h-16 w-16 rounded-full border border-edge object-cover"
           />
           <p className="max-w-2xl leading-relaxed text-ink-2">
-            A decade of distributed systems, cloud infrastructure, and engineering leadership —
-            now applied to shipping small, careful products quickly. Also an angel investor in{' '}
+            Over a decade of distributed systems, cloud infrastructure, and engineering
+            leadership. I like building things and toiling on hard problems. Also an angel
+            investor in{' '}
             <a
               href="https://www.thriftly.com/"
               target="_blank"

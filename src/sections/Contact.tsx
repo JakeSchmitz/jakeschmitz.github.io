@@ -29,12 +29,12 @@ const Contact = () => {
       <div className="mx-auto max-w-4xl px-6 py-20">
         <p className="text-sm font-medium uppercase tracking-[0.2em] text-ink-2">Contact</p>
         <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-          Have a project in mind?
+          Get in touch
         </h2>
         <p className="mt-4 max-w-xl leading-relaxed text-ink-2">
-          I take on select consulting and app projects. Tell me what you want to build and
-          I'll get back to you — or just say hi about engineering, on-device ML, or where the
-          warblers are this week.
+          I'm open to interesting projects. If you have one, email me — a rough idea is
+          plenty. Also happy to talk engineering, on-device ML, or where the warblers are
+          this week.
         </p>
         <form onSubmit={handleSubmit} className="mt-8 max-w-xl space-y-4">
           <div>
@@ -70,7 +70,7 @@ const Contact = () => {
               type="submit"
               className="rounded-full bg-ink px-6 py-2.5 text-sm font-medium text-canvas transition-opacity hover:opacity-80"
             >
-              Send request
+              Send
             </button>
             <p className="text-sm text-ink-2">Opens your email app, addressed to me.</p>
           </div>
