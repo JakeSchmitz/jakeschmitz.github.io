@@ -19,7 +19,7 @@ const Contact = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    const subject = name ? `Project request from ${name}` : 'Project request'
+    const subject = name ? `Hello from ${name}` : 'Hello from your site'
     const body = project
     window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
   }
@@ -32,9 +32,9 @@ const Contact = () => {
           Get in touch
         </h2>
         <p className="mt-4 max-w-xl leading-relaxed text-ink-2">
-          I'm open to interesting projects. If you have one, email me — a rough idea is
-          plenty. Also happy to talk engineering, on-device ML, or where the warblers are
-          this week.
+          I'm looking for my next full-time engineering role. If you're hiring, or just
+          want to talk engineering, on-device ML or where the warblers are this week, email
+          me.
         </p>
         <form onSubmit={handleSubmit} className="mt-8 max-w-xl space-y-4">
           <div>
@@ -53,7 +53,7 @@ const Contact = () => {
           </div>
           <div>
             <label htmlFor="contact-project" className="mb-1.5 block text-sm font-medium">
-              What do you want to build?
+              What's on your mind?
             </label>
             <textarea
               id="contact-project"
@@ -62,7 +62,7 @@ const Contact = () => {
               rows={5}
               required
               className="w-full resize-y rounded-lg border border-edge bg-surface px-4 py-2.5 text-ink outline-none transition-colors placeholder:text-ink-2/60 focus:border-ink"
-              placeholder="A rough idea is plenty — what it does, who it's for, and any timeline."
+              placeholder="A role, a project, or just hello."
             />
           </div>
           <div className="flex flex-wrap items-center gap-4">

@@ -74,6 +74,28 @@ const Work = () => {
   return (
     <section id="work" className="scroll-mt-16">
       <div className="mx-auto max-w-4xl px-6 pb-20 pt-16 sm:pt-24">
+        <div className="mb-16 max-w-2xl">
+          <p className="text-lg leading-relaxed text-ink-2 sm:text-xl">
+            Engineering leader and builder. Former Director of Engineering at Happy Returns,
+            a UPS company. Looking for my next full-time role.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-5 text-sm font-medium">
+            <a
+              href="https://www.linkedin.com/in/jacob-schmitz-17564763/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4 transition-opacity hover:opacity-70"
+            >
+              LinkedIn →
+            </a>
+            <a
+              href="mailto:jake.schmitz101@gmail.com"
+              className="underline underline-offset-4 transition-opacity hover:opacity-70"
+            >
+              Email →
+            </a>
+          </div>
+        </div>
         <h2 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
           What I've been up to lately
         </h2>

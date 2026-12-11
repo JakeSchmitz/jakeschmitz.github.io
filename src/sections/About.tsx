@@ -1,15 +1,25 @@
 const roles = [
   {
+    period: '2026 — Now',
+    org: 'Independent',
+    note: 'Building the apps above.',
+  },
+  {
     period: '2021 — 2026',
     org: 'Happy Returns, a UPS company',
-    note: 'Director of Engineering. Led Logistics, Platform, and Infrastructure; drove the warehouse robotics program.',
+    note: 'Senior engineer to Director of Engineering in under three years. Led Logistics, Platform and Infrastructure, drove the warehouse robotics program, cut $1M+ a year in cloud spend.',
     href: 'https://www.youtube.com/watch?v=etXGdhpCAK8&ab_channel=HappyReturns%2CaUPSCompany',
   },
   {
     period: '2016 — 2021',
     org: 'Vantiq',
-    note: 'Senior Architect. Early employee building the platform for real-time, event-driven systems.',
+    note: 'Employee #4 and Senior Architect. Real-time, event-driven platform; patents.',
     href: 'https://vantiq.com/platform/',
+  },
+  {
+    period: '2015 — 2016',
+    org: 'Cloudera',
+    note: 'Software engineer on the tools team.',
   },
   {
     period: '2015',
@@ -30,9 +40,12 @@ const About = () => {
             className="h-16 w-16 rounded-full border border-edge object-cover"
           />
           <p className="max-w-2xl leading-relaxed text-ink-2">
-            Over a decade of distributed systems, cloud infrastructure, and engineering
-            leadership. I like building things and toiling on hard problems. Also an angel
-            investor in{' '}
+            Over a decade building engineering teams and platforms. Most recently I was
+            Director of Engineering at Happy Returns, a UPS company, where I led platform,
+            infrastructure and warehouse logistics, cut more than $1M a year in cloud spend
+            and brought agentic coding into everyday engineering. Before that I was employee
+            #4 and Senior Architect at Vantiq, and a named inventor on several patents. I
+            like building things and toiling on hard problems. Also an angel investor in{' '}
             <a
               href="https://www.thriftly.com/"
               target="_blank"
