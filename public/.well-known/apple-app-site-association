@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["C27E37W5BK.com.godwit.Godwit"],
+        "components": [
+          { "/": "/godwit/wearables", "comment": "Meta AI callback for Godwit glasses registration" },
+          { "/": "/godwit/wearables/*" }
+        ]
+      }
+    ]
+  }
+}
