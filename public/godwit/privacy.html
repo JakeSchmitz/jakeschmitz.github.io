@@ -1,133 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="robots" content="index, follow" />
-  <title>Godwit — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for Godwit, a hands-free, on-device birding app. No accounts, no analytics, no tracking — your data stays on your device." />
-  <style>
-    :root {
-      --ink: #1c2b24;
-      --ink-secondary: #4a5a52;
-      --green: #2e7d5b;
-      --canvas: #f6f8f5;
-      --surface: #ffffff;
-      --border: #e2e8e2;
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      background: var(--canvas);
-      color: var(--ink);
-      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      padding: 2.5rem 1.25rem 4rem;
-    }
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 2.5rem;
-      box-shadow: 0 4px 24px rgba(28, 43, 36, 0.05);
-    }
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 0.5rem;
-      margin-bottom: 0.25rem;
-    }
-    .brand h1 {
-      font-size: 1.9rem;
-      margin: 0;
-      letter-spacing: -0.02em;
-    }
-    .brand .dot { color: var(--green); }
-    .updated {
-      color: var(--ink-secondary);
-      font-size: 0.9rem;
-      margin: 0 0 1.75rem;
-    }
-    h2 {
-      font-size: 1.2rem;
-      margin: 2rem 0 0.6rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--border);
-      color: var(--green);
-    }
-    h2:first-of-type { border-top: none; padding-top: 0; }
-    p { color: var(--ink-secondary); margin: 0.6rem 0; }
-    strong { color: var(--ink); }
-    ul { color: var(--ink-secondary); padding-left: 1.25rem; }
-    li { margin: 0.4rem 0; }
-    a { color: var(--green); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .lede { color: var(--ink); font-size: 1.05rem; }
-    footer {
-      max-width: 720px;
-      margin: 1.5rem auto 0;
-      text-align: center;
-      color: var(--ink-secondary);
-      font-size: 0.85rem;
-    }
-    code { background: var(--canvas); padding: 0.1em 0.35em; border-radius: 5px; font-size: 0.95em; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godwit privacy policy</title>
+<style>
+:root { color-scheme:light; --ink:#17372c; --green:#186246 }
+* {box-sizing:border-box}
+body {margin:0; color:var(--ink); background:#f7f8f3; font:17px/1.62 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main,nav,footer {max-width:740px; margin:auto; padding:0 24px}
+nav,footer {display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-block:1.4rem}
+nav {border-bottom:1px solid #cad9ce}
+footer {margin-top:3rem; border-top:1px solid #cad9ce; font-size:.9rem}
+a {color:var(--green); text-underline-offset:.16em; overflow-wrap:anywhere}
+a:hover {color:#733308}
+h1,h2,.wordmark {font-family:Georgia,serif; letter-spacing:-.025em; line-height:1.14}
+.wordmark {font-weight:bold; font-size:1.7rem}
+h1 {font-size:clamp(2.3rem,7vw,3.5rem); margin:3rem 0 1rem}
+h2 {font-size:1.55rem; margin:2rem 0 .6rem}
+p {margin:.75em 0}
+.updated {font-size:.94rem; color:#486253}
+</style>
 </head>
 <body>
-  <main>
-    <div class="brand"><h1>Godwit</h1><span class="dot">●</span></div>
-    <p class="updated">Privacy Policy · Last updated: December 1, 2026</p>
-
-    <p class="lede">Godwit is a hands-free birding companion. We designed it to keep your data on your device. <strong>Godwit does not have user accounts, does not run analytics or advertising, and does not collect or transmit your personal data to us or to any third-party tracker.</strong></p>
-
-    <h2>The short version</h2>
-    <ul>
-      <li>All bird identification (audio) and voice logging (speech) happen <strong>on your device</strong>. Audio and speech are <strong>never uploaded</strong>.</li>
-      <li>Your sightings, sessions, and walk track are stored <strong>locally on your device</strong>.</li>
-      <li>Location is used <strong>on your device</strong> to tag sightings and map your walk; it is <strong>not</strong> sent to us. Showing a route map and preparing an eBird export use <strong>Apple Maps</strong> services (see below).</li>
-      <li>The only network requests Godwit makes are to fetch public reference <strong>photos</strong> of birds, to <strong>Apple Maps</strong> for map tiles and place names, and any export/sharing <strong>you</strong> initiate.</li>
-    </ul>
-
-    <h2>What Godwit accesses, and why</h2>
-    <p><strong>Microphone.</strong> While a listening session is running, Godwit processes audio <strong>on-device</strong> to identify bird calls. Short clips of detected calls may be kept <strong>locally</strong> so you can replay them (“Hear”). Audio is not sent off the device.</p>
-    <p><strong>Speech recognition (optional — “Voice logging”).</strong> If you enable voice logging, Godwit uses Apple’s <strong>on-device</strong> speech recognition to turn a spoken bird name into a logged sighting. Speech is recognized on the device and is <strong>not</strong> sent to Apple’s servers or to us.</p>
-    <p><strong>Location (optional).</strong> With your permission, Godwit uses your location to tag sightings and draw your session route, and to suggest a nearby place name for an eBird-format export. Location data is stored <strong>locally</strong> and is <strong>not</strong> transmitted to us. Place-name lookups and the route map use Apple Maps — see “Maps and place names” below.</p>
-    <p><strong>Bluetooth and local network (optional).</strong> If you use compatible Meta glasses, Godwit connects to them over Bluetooth or your local Wi-Fi network to show bird IDs on the display. Godwit uses Meta’s Wearables Device Access Toolkit, and setting up the glasses goes through Meta’s <strong>Meta AI</strong> app, which is governed by <a href="https://www.meta.com/legal/privacy-policy/">Meta’s privacy policy</a>. Godwit <strong>opts out</strong> of the toolkit’s analytics and crash reporting, so the toolkit does not send Godwit usage or crash data to Meta.</p>
-    <p><strong>Glasses microphone and head motion (optional, beta).</strong> If you choose to listen with the glasses, Godwit receives audio from the glasses’ microphones (and, for the heard-direction arrow, the glasses’ motion sensors) over that same connection and processes it <strong>on your phone</strong>, exactly like phone audio — it is not sent to us. Meta’s toolkit only delivers glasses audio alongside a camera stream, so the glasses’ camera runs (and its light is on) while they listen; Godwit asks for the smallest stream and never keeps, decodes or sends any video. Meta AI asks for camera and microphone access for Godwit the first time.</p>
-
-    <h2>Maps and place names (Apple)</h2>
-    <p>Godwit uses Apple’s mapping services, which are governed by <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>:</p>
-    <ul>
-      <li><strong>Route map.</strong> When you view a session’s route, the map loads Apple Maps tiles for the area shown.</li>
-      <li><strong>Export location.</strong> When you open the eBird export screen, Godwit sends a representative coordinate from that session to Apple to suggest a place name, state, and country.</li>
-      <li><strong>Location search.</strong> If you search for a location on the export screen, the text you type is sent to Apple to find matching places.</li>
-    </ul>
-    <p>Godwit sends this information only to Apple, only to answer that request, and never to us or anyone else.</p>
-
-    <h2>Bird reference photos (third-party services)</h2>
-    <p>To show a photo of an identified species, Godwit uses bundled images where possible. When a species isn’t bundled, Godwit requests a public photo from <strong>Wikimedia Commons</strong> and/or <strong>iNaturalist</strong> by sending the <strong>species name</strong> (not any personal information). As with any web request, those services receive your device’s IP address. Their use of that information is governed by their own privacy policies:</p>
-    <ul>
-      <li>Wikimedia Foundation: <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></li>
-      <li>iNaturalist: <a href="https://www.inaturalist.org/pages/privacy">inaturalist.org/pages/privacy</a></li>
-    </ul>
-
-    <h2>Exporting your data</h2>
-    <p>Godwit can generate an <strong>eBird-format CSV</strong> of your sightings on your device. If you choose to share or upload that file (for example, to eBird), that action is <strong>initiated by you</strong> through the iOS share sheet; Godwit does not transmit it automatically, and we never receive a copy.</p>
-
-    <h2>Data retention and deletion</h2>
-    <p>Your data lives on your device. You can delete individual sessions in the app, or delete the app to remove all of its local data. We hold no copy to delete because we never receive it.</p>
-
-    <h2>Children’s privacy</h2>
-    <p>Godwit is not directed to children under 13 and does not knowingly collect personal information from children.</p>
-
-    <h2>Changes to this policy</h2>
-    <p>We may update this policy as the app evolves. Material changes will be reflected here with a new “Last updated” date.</p>
-
-    <h2>Contact</h2>
-    <p>Questions about privacy? Contact us at <a href="mailto:jake.schmitz101@gmail.com">jake.schmitz101@gmail.com</a>.</p>
-  </main>
-  <footer>© 2026 Godwit</footer>
+<nav><span class="wordmark">Godwit</span><a href="support.html">Support</a></nav>
+<main>
+<h1>Godwit privacy policy</h1>
+<p class="updated">Updated December 24, 2026</p>
+<p><strong>Bird identification runs on your iPhone.</strong> Godwit has no accounts, advertising or tracking. We do not receive your recordings, routes, sightings or checklists when you use the app. If you contact support, we receive what you choose to send.</p>
+<h2>Listening and voice logging</h2>
+<p>Godwit uses the microphone during a listening session, including while your screen is locked. It holds short replay clips in memory during the session and clears them when the session ends. Godwit does not automatically upload audio.</p>
+<p>Voice logging is optional. It uses Apple&#x27;s on-device speech recognition. When on-device recognition is unavailable, Godwit does not switch to server recognition.</p>
+<h2>Optional recordings</h2>
+<p><strong>Save session audio</strong> is off by default. If you turn it on in Settings, Godwit saves full audio and a detection log for subsequent sessions on your phone. Audio may include voices and other sounds around you. Be mindful of other people when recording. You can share a recording and its detection log from the session screen.</p>
+<p>Turning off recording affects future sessions. <strong>Deleting a session leaves its separately saved audio and logs in Files.</strong> To remove them, open Files → On My iPhone → Godwit → DebugSessions and delete the matching folder. To remove deleted files immediately, also clear those items from Recently Deleted in Files.</p>
+<h2>Sightings and location</h2>
+<p>Sessions, detections, confirmed sightings, lists and preferences live on your device. With your permission, Godwit can tag sightings and record a route during an active walk, even with the screen locked. In versions with regional matching, Godwit can use local records on your phone to help identify nearby birds. You can listen without granting location access.</p>
+<p>Apple Maps serves map tiles for the area you view. When you prepare an export, Godwit may send a representative coordinate to Apple for a place name, state and country. If you search for a location, the search text goes to Apple. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+<h2>Reference photos</h2>
+<p>Godwit includes some photos in the app. For other birds it can request photos from Wikimedia Commons and iNaturalist using a species name. These services receive network information such as your IP address. Godwit does not attach your route, microphone recording or checklist to the request. See the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia privacy policy</a> and <a href="https://www.inaturalist.org/pages/privacy">iNaturalist privacy policy</a>.</p>
+<h2>Sharing and retention</h2>
+<p>Godwit creates eBird-format CSV files on your device. When you choose a sharing destination, that service receives the information you share. An export may include dates, places, coordinates, species, counts and notes. Review files before sharing. Copies you export, share or back up are managed separately from the app.</p>
+<p>Your records remain on your phone until you remove them. Deleting a session in Sessions removes its detections, route and confirmed sightings. Remove any saved recordings separately as described above. Deleting the app removes its local app data. Device backups and copies saved elsewhere may remain.</p>
+<p>You can stop a session at any time. Change microphone, location and speech permissions in iPhone Settings → Privacy &amp; Security. You can also turn off voice logging or recording in Godwit Settings.</p>
+<h2>Optional glasses test versions</h2>
+<p>The phone-only version works without glasses. In test versions with a glasses connection, Godwit uses Meta&#x27;s Wearables Device Access Toolkit over Bluetooth or local Wi-Fi. Registration uses Meta AI. The app opts out of toolkit analytics. See <a href="https://www.meta.com/legal/privacy-policy/">Meta’s privacy policy</a>.</p>
+<p>In experimental versions with glasses audio, the camera light comes on because the toolkit delivers microphone audio with a camera stream. Godwit does not decode or save video. It processes audio and optional motion data on the phone. If recording is enabled, the recording folder can also contain multichannel audio, frame timing and optional motion and direction logs.</p>
+<h2>Contact and changes</h2>
+<p>Godwit is not directed to children under 13. We do not knowingly collect children&#x27;s personal information. We update this page when our practices change.</p>
+<p>For privacy questions or to request deletion of information you sent to support, email <a href="mailto:jake.schmitz101@gmail.com">jake.schmitz101@gmail.com</a>. You can also visit <a href="support.html">Godwit support</a>.</p>
+</main>
+<footer><a href="mailto:jake.schmitz101@gmail.com">Contact Godwit</a><a href="support.html">Support</a></footer>
 </body>
 </html>
